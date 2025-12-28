@@ -1,0 +1,30 @@
+{
+  "name": "hotel-management-system",
+  "version": "2.0.0",
+  "description": "A modern, fully client-side hotel management web application with enhanced UI",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8080 -o",
+    "dev": "npx http-server . -p 8080 -o"
+  },
+  "keywords": [
+    "hotel",
+    "management",
+    "booking",
+    "restaurant",
+    "static-site",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rishikreddycheruku/Hotel-Management-System.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
